@@ -72,6 +72,7 @@ header button img {
     justify-content: center;
     align-items: center;
     gap: 15px;
+    cursor: pointer;
 }
 
 .linkdInBtn {
@@ -85,16 +86,28 @@ header button img {
   filter: brightness(0) invert(1);
 }
 
-.about p {
-  margin-top: 15px;
-  margin-bottom: 15px;
+
+.about {
+  padding: 15px;
 }
 
-.interests p {
-  margin-top: 15px;
+.interests {
+  padding: 15px;
 }
 
 footer {
-  display: flex;
-  flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    padding: 20px 0;
+    margin-top: 30px;
+    background-color: #161619;
+}
+
+footer img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
 }
