@@ -1,12 +1,32 @@
-# React + Vite
+﻿# Digital Business Card
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal digital business card built with React and Vite as part of the Scrimba learning journey. It introduces Maciej, an IT technician learning full-stack development, and includes contact details, an about section, and interests.
 
-Currently, two official plugins are available:
+## Built with
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React
+- Vite
+- CSS
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Make sure Node.js and npm are installed, then run:
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed in the terminal to view the card.
+
+## Available scripts
+
+- `npm run dev` — start the development server.
+- `npm run build` — create a production build in `dist`.
+- `npm run serve` — preview the production build locally after building.
+
+## Project structure
+
+- `components/` — the card's header, about, interests, and footer components.
+- `src/` — the application entry point and styles.
+- `img/` — the portrait and icons used by the card.
