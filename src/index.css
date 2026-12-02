@@ -30,17 +30,46 @@ header {
 
 }
 
+.buttonsEl {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
 .buttonsEl a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+
     width: 120px;
     height: 34px;
-    margin-top: 20px;
+
     text-decoration: none;
     font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
 }
 
 .buttonsEl a img {
     width: 20px;
     height: 20px;
+}
+
+.emailBtn {
+    background-color: white;
+    color: #1A1B21;
+}
+
+.linkdInBtn {
+    background-color: #5093E2;
+    color: white;
+}
+
+.linkdInBtn img {
+    filter: brightness(0) invert(1);
 }
 
 .emailBtn {
@@ -57,24 +86,8 @@ header img {
   color: #F3BF99;
 }
 
-.emailBtn, .linkdInBtn {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-    cursor: pointer;
-}
 
-.linkdInBtn {
-    background-color: #5093E2;
-    color: white;
-    border: none;
-    border-radius: 6px;
-}
 
-.linkdInBtn img {
-  filter: brightness(0) invert(1);
-}
 
 
 .about {
