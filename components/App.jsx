@@ -3,7 +3,7 @@ export default function App() {
 
   return (
     <>
-    <main>
+    <div className="main">
       <header>
         <img src="/img/Maciej.jpg" width="320px" alt="portrait of myself"/>
         <div className="InfoEl">
@@ -15,9 +15,19 @@ export default function App() {
           <button className="linkdInBtn"><img src="/img/linkedin-brands-solid-full.svg" />LinkdIn</button>
           </div>
         </div>
-
       </header>
-    </main>
+      <div className="about">
+        <h2>About</h2>
+        <p>I am a frontend developer with a particular interest in making things simple and automating daily tasks. I try to keep up with security and best practices, and am always looking for new things to learn.</p>
+      </div>
+      <div className="interests">
+        <h2>Interests</h2>
+        <p>Food expert. Music scholar. Reader. Internet fanatic. Bacon buff. Entrepreneur. Travel geek. Pop culture ninja. Coffee fanatic.</p>
+      </div>
+      <footer>
+
+      </footer>
+    </div>
     </>
   )
 }
