@@ -30,38 +30,28 @@ header {
 
 }
 
- header button {
-  width: 120px;
-  height: 34px;
-  margin-top: 20px;
+.buttonsEl a {
+    width: 120px;
+    height: 34px;
+    margin-top: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.buttonsEl a img {
+    width: 20px;
+    height: 20px;
+}
+
+.emailBtn {
+    color: #1A1B21;
 }
 
 header img {
   width: 100%;
 }
 
-header button img {
-  width: 20px;
-  height: 20px;
-}
 
-.buttonsEl {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-direction: row;
-  gap: 15px;
-}
-
-.emailBtn {
-  background-color: white;
-  border-radius: 5px;
-}
-
-.linkdInBtn {
-  background-color: white;
-  border-radius: 5px;
-}
 
 .InfoEl span {
   color: #F3BF99;
